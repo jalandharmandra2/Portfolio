@@ -566,6 +566,20 @@ textarea:focus-visible {
     linear-gradient(135deg, #131214, #101011 62%, #141216);
 }
 
+.project-card-library {
+  background:
+    radial-gradient(ellipse at 82% 38%, rgba(57, 95, 104, 0.22), transparent 46%),
+    radial-gradient(ellipse at 12% 82%, rgba(108, 82, 55, 0.12), transparent 42%),
+    linear-gradient(135deg, #111315, #101011 62%, #121416);
+}
+
+.project-card-password {
+  background:
+    radial-gradient(ellipse at 85% 30%, rgba(82, 117, 94, 0.2), transparent 48%),
+    radial-gradient(ellipse at 12% 85%, rgba(128, 78, 64, 0.12), transparent 42%),
+    linear-gradient(135deg, #101211, #101011 62%, #111412);
+}
+
 .project-card-header {
   position: relative;
   z-index: 1;
@@ -628,6 +642,31 @@ textarea:focus-visible {
   font-size: 8px;
   font-weight: 600;
   letter-spacing: 0.09em;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid rgba(244, 241, 238, 0.38);
+  color: #f2eeeb;
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+}
+
+.project-link span {
+  color: #ef6258;
+  font-size: 12px;
 }
 
 .project-screen,
