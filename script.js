@@ -23,7 +23,7 @@ if ("IntersectionObserver" in window && !reducedMotion) {
   );
 
   document
-    .querySelectorAll(".projects-heading, .project-copy, .experience-heading, .timeline-card, .certifications, .contact-heading, .contact-form")
+    .querySelectorAll(".skills-heading, .skills-list, .projects-heading, .project-copy, .experience-heading, .timeline-card, .certifications-heading, .certifications-grid, .contact-heading, .contact-form")
     .forEach((element) => {
       element.classList.add("reveal");
       revealObserver.observe(element);
